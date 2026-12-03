@@ -1,12 +1,8 @@
 {
   "window_days": 60,
-  "generated_at": "2026-12-02T02:03:44.593560+00:00",
+  "generated_at": "2026-12-03T06:58:38.176556+00:00",
   "story_count": 71,
   "burndown": [
-    {
-      "date": "2026-10-03",
-      "open": 3
-    },
     {
       "date": "2026-10-04",
       "open": 3
@@ -246,52 +242,56 @@
     {
       "date": "2026-12-02",
       "open": 3
+    },
+    {
+      "date": "2026-12-03",
+      "open": 3
     }
   ],
   "velocity": [
     {
-      "week_start": "2026-10-03",
-      "week_end": "2026-10-10",
+      "week_start": "2026-10-04",
+      "week_end": "2026-10-11",
       "closed": 0
     },
     {
-      "week_start": "2026-10-10",
-      "week_end": "2026-10-17",
+      "week_start": "2026-10-11",
+      "week_end": "2026-10-18",
       "closed": 0
     },
     {
-      "week_start": "2026-10-17",
-      "week_end": "2026-10-24",
+      "week_start": "2026-10-18",
+      "week_end": "2026-10-25",
       "closed": 0
     },
     {
-      "week_start": "2026-10-24",
-      "week_end": "2026-10-31",
+      "week_start": "2026-10-25",
+      "week_end": "2026-11-01",
       "closed": 7
     },
     {
-      "week_start": "2026-10-31",
-      "week_end": "2026-11-07",
+      "week_start": "2026-11-01",
+      "week_end": "2026-11-08",
       "closed": 0
     },
     {
-      "week_start": "2026-11-07",
-      "week_end": "2026-11-14",
+      "week_start": "2026-11-08",
+      "week_end": "2026-11-15",
       "closed": 0
     },
     {
-      "week_start": "2026-11-14",
-      "week_end": "2026-11-21",
+      "week_start": "2026-11-15",
+      "week_end": "2026-11-22",
       "closed": 0
     },
     {
-      "week_start": "2026-11-21",
-      "week_end": "2026-11-28",
+      "week_start": "2026-11-22",
+      "week_end": "2026-11-29",
       "closed": 0
     },
     {
-      "week_start": "2026-11-28",
-      "week_end": "2026-12-02",
+      "week_start": "2026-11-29",
+      "week_end": "2026-12-03",
       "closed": 0
     }
   ]
