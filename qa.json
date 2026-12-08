@@ -2,16 +2,10 @@
   "meta": {
     "repo": "Shashank2577/ai-sdlc",
     "repo_url": "https://github.com/Shashank2577/ai-sdlc",
-    "generated_at": "2026-12-07 19:05 UTC"
+    "generated_at": "2026-12-08 18:07 UTC"
   },
   "matrix": {
     "REQ-002": [
-      {
-        "number": 3,
-        "title": "P0-2: Dispatcher v0 \u2014 work item \u2192 headless agent session",
-        "state": "CLOSED",
-        "verdict": "pending"
-      },
       {
         "number": 4,
         "title": "P0-3: Developer role pack v0",
@@ -116,12 +110,6 @@
       }
     ],
     "REQ-003": [
-      {
-        "number": 3,
-        "title": "P0-2: Dispatcher v0 \u2014 work item \u2192 headless agent session",
-        "state": "CLOSED",
-        "verdict": "pending"
-      },
       {
         "number": 97,
         "title": "P0-18: Codex compiler target \u2014 compile_codex",
@@ -795,12 +783,6 @@
     ],
     "REQ-005": [
       {
-        "number": 2,
-        "title": "P0-1: DoD check \u2014 policy-as-code required status check",
-        "state": "CLOSED",
-        "verdict": "pending"
-      },
-      {
         "number": 6,
         "title": "P0-5: Traceability matrix generator v0",
         "state": "CLOSED",
@@ -916,12 +898,6 @@
       }
     ],
     "REQ-001": [
-      {
-        "number": 2,
-        "title": "P0-1: DoD check \u2014 policy-as-code required status check",
-        "state": "CLOSED",
-        "verdict": "pending"
-      },
       {
         "number": 18,
         "title": "P0-9: Generated tracker surfaces \u2014 project board sync + wiki publish",
@@ -1230,12 +1206,6 @@
       }
     ],
     "REQ-009": [
-      {
-        "number": 2,
-        "title": "P0-1: DoD check \u2014 policy-as-code required status check",
-        "state": "CLOSED",
-        "verdict": "pending"
-      },
       {
         "number": 5,
         "title": "P0-4: QA role pack v0 + verdict enforcement",
